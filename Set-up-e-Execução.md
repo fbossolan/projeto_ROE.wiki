@@ -10,7 +10,7 @@ Caso não queira executar via docker, as bibliotecas podem ser instaladas via o 
 
 As variáveis de ambiente contendo dados de login e api's devem ser configuradas em um arquivo `.env` que deve ser salvo na pasta raiz do projeto. Essas são as variáveis que devem ser configuradas:
 
-`AIRTABLE_BASE_ID="xxx"`
+`AIRTABLE_BASE_ID="xxx"` <br>
 `AIRTABLE_API_KEY="xxx"`
 `PUSHBULLET_API_KEY="xxx"`
 `TELEGRAM_BOT="xxx"`
