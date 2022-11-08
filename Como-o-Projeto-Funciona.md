@@ -6,7 +6,7 @@ Conforme a imagem acima, existem diversos serviços interligados que se comunica
 Qualquer *pull request* feito no código ativará a esteira de deploy que testa o código. Não havendo inconsistências, uma nova imagem Docker é gerada já contendo as bibliotecas necessárias para a execução do projeto e atualizada no DockerHub (ver [Dockerfile](https://github.com/flaboss/projeto_ROE/blob/main/Dockerfile) e [requirements.txt](https://github.com/flaboss/projeto_ROE/blob/main/requirements.txt))
 
 ### Execução em Produção:
-Essa seção dá uma visão sobre a pipeline do projeto. Para configurar um ambiente para a execução consultar .
+Essa seção dá uma visão sobre a pipeline do projeto. Para configurar um ambiente para a execução consultar a seção [setup e execução](https://github.com/flaboss/projeto_ROE/wiki/Set-up-e-Execu%C3%A7%C3%A3o).
 
 O projeto é executado invocando o arquivo `./modules/main.py`. Isso pode ser feito usando o comando `make pipeline_run`.
 
