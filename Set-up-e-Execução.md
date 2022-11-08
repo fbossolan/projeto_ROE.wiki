@@ -1,6 +1,6 @@
 Essa seção explica os passos para a execução do projeto.
 
-### Requisitos:
+### Requisitos
 Para clonar o projeto, usar os comandos da página do [repositório](https://github.com/flaboss/projeto_ROE).
 É recomendado o uso do Docker para a execução visto que já existe uma imagem configurada para esse projeto. Para criar um container com essa imagem é necessário executar o comando `make container` dentro do diretório raiz do projeto.
 
@@ -19,7 +19,7 @@ DATAPANE_API_KEY="xxx"
 BITDOTIO_USERNAME="xxx"
 BITDOTIO_PG_STRING="xxx"
 ```
-### Execução:
+### Execução
 A execução do projeto pode ser feita via comando `make pipeline_run`. Visto que após a execução alguns arquivos de log são criados é recomendado executar o comando:
  `! cd projeto_ROE/ && make pipeline_run && make clean`
 
